@@ -1,11 +1,3 @@
-pbl1-slp-telecom-churn/
-├── src/
-│   ├── slp_benchmark_viz.py
-│   └── slp_detailed_report.py
-├── .gitignore
-├── README.md
-└── requirements.txt
-
 # Prediksi Risiko Churn Pelanggan Telekomunikasi Menggunakan Single Layer Perceptron (SLP)
 
 Proyek **Project-Based Learning (PBL) 1 — Mata Kuliah Jaringan Syaraf Tiruan**, Program Studi Informatika, Universitas Teknologi Yogyakarta.
